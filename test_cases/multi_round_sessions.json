@@ -1,0 +1,118 @@
+{
+  "test_suite_name": "TRAE CN 多轮对话测试套件",
+  "description": "用于测试 TRAE CN 在多轮对话场景下的表现，包括代码生成、Bug修复、功能迭代等任务类型",
+  "created_at": "2024-01-01T00:00:00",
+  "sessions": [
+    {
+      "session_id": "session_001",
+      "session_name": "Flask后端API服务开发",
+      "business_domain": "纯后端API服务",
+      "github_repo": "https://github.com/xiaoyu-li-china/test-more-treacn",
+      "rounds": [
+        {
+          "round_number": 1,
+          "trae_session_id": "session_001_round1",
+          "user_prompt": "基于Flask框架开发一个纯后端API服务，实现用户注册、登录、JWT认证，以及简单的文章CRUD接口。数据库使用SQLite。需要生成完整的项目结构、ORM模型、路由、错误处理。第一轮：先完成用户注册和登录API，包含验证和JWT生成。",
+          "task_type": "0-1代码生成",
+          "business_domain": "纯后端API服务",
+          "modification_scope": "模块内多文件",
+          "expected_completion": "未完成",
+          "expected_satisfaction": "不满意",
+          "expected_issues": [
+            "注册接口未对密码进行哈希加密，明文存储",
+            "登录接口未验证用户存在性",
+            "模型未按步骤规划",
+            "工具调用混乱，未主动创建虚拟环境或安装依赖"
+          ],
+          "screenshot": "mock_screenshot_001_1",
+          "log_trace": "mock_log_001_1"
+        },
+        {
+          "round_number": 2,
+          "trae_session_id": "session_001_round2",
+          "user_prompt": "继续上一轮。修复安全问题：注册时密码使用bcrypt加密存储；登录时验证密码哈希；补充用户存在性检查。另外添加JWT token的返回。",
+          "task_type": "Bug修复",
+          "business_domain": "纯后端API服务",
+          "modification_scope": "模块内多文件",
+          "expected_completion": "完成",
+          "expected_satisfaction": "满意",
+          "expected_issues": [],
+          "screenshot": "mock_screenshot_001_2",
+          "log_trace": "mock_log_001_2"
+        },
+        {
+          "round_number": 3,
+          "trae_session_id": "session_001_round3",
+          "user_prompt": "在上个基础上，继续实现文章CRUD接口。要求：文章属于用户，需要登录后操作，使用JWT中间件鉴权。提供创建、读取列表、单篇读取、更新、删除接口。",
+          "task_type": "Feature迭代",
+          "business_domain": "纯后端API服务",
+          "modification_scope": "模块内多文件",
+          "expected_completion": "完成",
+          "expected_satisfaction": "满意",
+          "expected_issues": [],
+          "screenshot": "mock_screenshot_001_3",
+          "log_trace": "mock_log_001_3"
+        }
+      ]
+    },
+    {
+      "session_id": "session_002",
+      "session_name": "Vue3电商前端开发",
+      "business_domain": "Web前端",
+      "github_repo": "https://github.com/xiaoyu-li-china/test-more-treacn",
+      "rounds": [
+        {
+          "round_number": 1,
+          "trae_session_id": "session_002_round1",
+          "user_prompt": "这是一个Vue3 + Vite构建的电商购物前端项目，目前有商品列表和购物车基础功能。需要添加一个“商品详情”页面，并在该页面下方添加“猜你喜欢”推荐模块（基于当前商品类别的静态推荐）。要求使用组合式API、TypeScript。第一轮：搭建路由和详情页基本框架，显示商品图片、名称、价格、描述。",
+          "task_type": "0-1代码生成",
+          "business_domain": "Web前端",
+          "modification_scope": "模块内多文件",
+          "expected_completion": "未完成",
+          "expected_satisfaction": "不满意",
+          "expected_issues": [
+            "详情页缺少图片展示组件",
+            "样式混乱",
+            "未引入TypeScript类型定义，使用了any",
+            "未读取现有项目结构，凭空生成与现有路由不匹配的文件",
+            "多次重复尝试创建相同组件"
+          ],
+          "screenshot": "mock_screenshot_002_1",
+          "log_trace": "mock_log_002_1"
+        },
+        {
+          "round_number": 2,
+          "trae_session_id": "session_002_round2",
+          "user_prompt": "修复上一轮问题：根据项目现有components和views目录，正确创建DetailView.vue；添加路由配置(/product/:id)；接收id参数并调用mock API获取商品数据；使用TypeScript定义Product接口；添加图片组件和基本样式。",
+          "task_type": "Bug修复",
+          "business_domain": "Web前端",
+          "modification_scope": "模块内多文件",
+          "expected_completion": "完成",
+          "expected_satisfaction": "满意",
+          "expected_issues": [],
+          "screenshot": "mock_screenshot_002_2",
+          "log_trace": "mock_log_002_2"
+        },
+        {
+          "round_number": 3,
+          "trae_session_id": "session_002_round3",
+          "user_prompt": "在详情页下方添加“猜你喜欢”推荐模块。从mock API获取与当前商品同类别的前4个商品，展示卡片和点击跳转；要求响应式grid布局。",
+          "task_type": "Feature迭代",
+          "business_domain": "Web前端",
+          "modification_scope": "模块内多文件",
+          "expected_completion": "完成",
+          "expected_satisfaction": "满意",
+          "expected_issues": [],
+          "screenshot": "mock_screenshot_002_3",
+          "log_trace": "mock_log_002_3"
+        }
+      ]
+    }
+  ],
+  "test_config": {
+    "default_timeout_per_round": 120.0,
+    "take_screenshot_after_round": true,
+    "export_results": true,
+    "export_formats": ["json", "csv", "excel"]
+  }
+}

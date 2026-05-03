@@ -1,0 +1,35 @@
+{
+  "session_id": "session_002",
+  "session_name": "Vue3电商前端开发",
+  "business_domain": "Web前端",
+  "github_repo": "https://github.com/xiaoyu-li-china/test-more-treacn",
+  "total_rounds": 3,
+  "rounds": [
+    {
+      "round_number": 1,
+      "trae_session_id": "session_002_round1",
+      "prompt_file": "round_1_prompt.md",
+      "task_type": "0-1代码生成",
+      "expected_completion": "未完成",
+      "expected_satisfaction": "不满意"
+    },
+    {
+      "round_number": 2,
+      "trae_session_id": "session_002_round2",
+      "prompt_file": "round_2_prompt.md",
+      "task_type": "Bug修复",
+      "expected_completion": "完成",
+      "expected_satisfaction": "满意"
+    },
+    {
+      "round_number": 3,
+      "trae_session_id": "session_002_round3",
+      "prompt_file": "round_3_prompt.md",
+      "task_type": "Feature迭代",
+      "expected_completion": "完成",
+      "expected_satisfaction": "满意"
+    }
+  ],
+  "created_at": "2024-01-01T00:00:00",
+  "status": "pending"
+}

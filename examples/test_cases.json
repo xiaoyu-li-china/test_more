@@ -1,0 +1,52 @@
+{
+  "test_suite_name": "TRAE CN 基础功能测试",
+  "description": "用于验证 TRAE CN 基本对话功能的测试用例集",
+  "created_at": "2024-01-01T00:00:00",
+  "test_cases": [
+    {
+      "id": "tc_001",
+      "name": "简单问候测试",
+      "prompt": "你好，请简单介绍一下你自己。",
+      "expected_response": "应该返回一个友好的自我介绍",
+      "tags": ["基础", "问候"],
+      "timeout": 30.0,
+      "take_screenshot": true
+    },
+    {
+      "id": "tc_002",
+      "name": "Python 代码生成测试",
+      "prompt": "请用 Python 写一个简单的 Hello World 程序。",
+      "expected_response": "应该返回 Python 代码",
+      "tags": ["代码", "Python"],
+      "timeout": 45.0,
+      "take_screenshot": true
+    },
+    {
+      "id": "tc_003",
+      "name": "数学计算测试",
+      "prompt": "请计算 12345 + 67890 等于多少？",
+      "expected_response": "应该返回 80235",
+      "tags": ["数学", "计算"],
+      "timeout": 30.0,
+      "take_screenshot": true
+    },
+    {
+      "id": "tc_004",
+      "name": "多轮对话测试 - 第一部分",
+      "prompt": "我正在学习 Python，请解释一下什么是列表推导式？",
+      "expected_response": "应该解释列表推导式的概念",
+      "tags": ["多轮对话", "Python"],
+      "timeout": 60.0,
+      "take_screenshot": true
+    },
+    {
+      "id": "tc_005",
+      "name": "多轮对话测试 - 第二部分",
+      "prompt": "能不能给我一个实际的使用例子？",
+      "expected_response": "应该提供列表推导式的代码示例",
+      "tags": ["多轮对话", "Python"],
+      "timeout": 45.0,
+      "take_screenshot": true
+    }
+  ]
+}

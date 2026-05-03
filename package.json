@@ -1,0 +1,20 @@
+{
+  "name": "trae-cn-automation",
+  "version": "1.0.0",
+  "description": "TRAE CN UI Automation Test Framework",
+  "main": "index.js",
+  "scripts": {
+    "start-electromcp": "npx electromcp"
+  },
+  "keywords": [
+    "trae-cn",
+    "automation",
+    "electron",
+    "mcp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "electromcp": "^1.0.0"
+  }
+}
